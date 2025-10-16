@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/KOPPEE-Coffee/static/css/main.9cbdb88d.css",
-    "main.js": "/KOPPEE-Coffee/static/js/main.ebc388af.js",
+    "main.js": "/KOPPEE-Coffee/static/js/main.ba82c14f.js",
     "static/js/453.bad19e0d.chunk.js": "/KOPPEE-Coffee/static/js/453.bad19e0d.chunk.js",
     "static/media/Generated Image October 16, 2025 - 5_52PM.png": "/KOPPEE-Coffee/static/media/Generated Image October 16, 2025 - 5_52PM.bfa7586a673f20667953.png",
     "static/media/about.png": "/KOPPEE-Coffee/static/media/about.eaecffd48600a7dd44fd.png",
@@ -21,11 +21,11 @@
     "static/media/fa-v4compatibility.woff2": "/KOPPEE-Coffee/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
     "index.html": "/KOPPEE-Coffee/index.html",
     "main.9cbdb88d.css.map": "/KOPPEE-Coffee/static/css/main.9cbdb88d.css.map",
-    "main.ebc388af.js.map": "/KOPPEE-Coffee/static/js/main.ebc388af.js.map",
+    "main.ba82c14f.js.map": "/KOPPEE-Coffee/static/js/main.ba82c14f.js.map",
     "453.bad19e0d.chunk.js.map": "/KOPPEE-Coffee/static/js/453.bad19e0d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.9cbdb88d.css",
-    "static/js/main.ebc388af.js"
+    "static/js/main.ba82c14f.js"
   ]
 }
