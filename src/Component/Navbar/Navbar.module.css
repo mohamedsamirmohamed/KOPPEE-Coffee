@@ -1,0 +1,198 @@
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50; /* تأكد من أن الـ Navbar يظهر فوق كل شيء */
+  background: transparent;
+  padding: 1.5rem 4rem; /* Padding افتراضي للشاشات الكبيرة */
+  transition: padding 0.3s ease-in-out;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* تحديد أقصى عرض للـ Navbar */
+  margin: 0 auto; /* توسيط الـ Navbar */
+}
+
+.logo {
+  font-size: 2.5rem; /* حجم افتراضي للشاشات الكبيرة */
+  font-weight: bold;
+  color: white;
+  letter-spacing: 2px;
+  transition: font-size 0.3s ease-in-out;
+}
+
+.navLinks {
+  display: flex; /* إظهار الروابط بشكل افتراضي */
+  gap: 2rem;
+}
+
+.navItem {
+  color: white;
+  font-size: 1.1rem; /* حجم افتراضي للشاشات الكبيرة */
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out, font-size 0.3s ease-in-out;
+  position: relative; /* لتحديد مكان الخط السفلي */
+  padding-bottom: 5px; /* مسافة للخط */
+}
+
+.navItem:hover {
+  color: #d97706; /* amber-600 */
+}
+
+/* الخط السفلي النشط */
+.navItem.active {
+  color: #d97706;
+}
+.navItem.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px; /* سمك الخط */
+  background-color: #d97706;
+}
+
+/* ===== زر القائمة (Hamburger Menu) ===== */
+.menuIcon {
+  display: none; /* إخفاء زر القائمة افتراضيًا على الشاشات الكبيرة */
+  color: white;
+  cursor: pointer;
+  z-index: 100; /* لضمان ظهوره فوق القائمة الجانبية */
+}
+
+/* ===== القائمة الجانبية (Sidebar) ===== */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px; /* إخفاء القائمة خارج الشاشة */
+  width: 250px;
+  height: 100%;
+  background-color: #333; /* لون خلفية القائمة */
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+  transition: right 0.3s ease-in-out;
+  z-index: 99;
+  display: flex;
+  flex-direction: column;
+  padding-top: 4rem; /* مسافة من الأعلى */
+  gap: 1.5rem;
+}
+
+.sidebarOpen {
+  right: 0; /* إظهار القائمة */
+}
+
+.sidebarCloseButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebarItem {
+  color: white;
+  font-size: 1.2rem;
+  padding: 0.8rem 1.5rem;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.sidebarItem:hover {
+  background-color: #444;
+  color: #d97706;
+}
+
+.sidebarItem.active {
+  color: #d97706;
+  background-color: #444;
+}
+
+/* ===== Overlay (الطبقة الشفافة عند فتح القائمة) ===== */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 90; /* تحت القائمة الجانبية وفوق باقي المحتوى */
+}
+
+/* ===== استجابة التصميم لأحجام الشاشات المختلفة ===== */
+
+/* شاشات كبيرة جدًا (مثال: > 1200px - lg/xl) */
+@media (min-width: 1201px) {
+  .logo {
+    font-size: 2.8rem;
+  }
+  .navItem {
+    font-size: 1.2rem;
+  }
+  .navbar {
+    padding: 1.5rem 6rem;
+  }
+}
+
+/* شاشات متوسطة (مثال: 769px - 1200px - md/lg) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .navbar {
+    padding: 1.2rem 2.5rem;
+  }
+  .logo {
+    font-size: 2.2rem;
+  }
+  .navLinks {
+    gap: 1.5rem;
+  }
+  .navItem {
+    font-size: 1rem;
+  }
+}
+
+/* شاشات تابلت وهواتف كبيرة (مثال: <= 768px - sm/md) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 1.5rem; /* تقليل البادئة */
+  }
+  .logo {
+    font-size: 2rem; /* تقليل حجم الشعار */
+  }
+  .navLinks {
+    display: none; /* إخفاء الروابط التقليدية */
+  }
+  .menuIcon {
+    display: block; /* إظهار زر القائمة */
+  }
+  /* تعديل القائمة الجانبية لتكون بملء الشاشة إذا أردت على التابلت */
+  .sidebar {
+    width: 200px; /* عرض أصغر للقائمة الجانبية */
+  }
+}
+
+/* شاشات الهواتف (مثال: <= 480px - xs/sm) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.8rem 1rem; /* تقليل البادئة أكثر */
+  }
+  .logo {
+    font-size: 1.8rem; /* تقليل حجم الشعار أكثر */
+  }
+  .sidebar {
+    width: 180px; /* عرض أصغر للقائمة الجانبية */
+  }
+  .sidebarItem {
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+  }
+}

@@ -1,0 +1,228 @@
+/* ======================================================= */
+/* ====== التصميم الأساسي ====== */
+/* ======================================================= */
+
+.aboutSection {
+  padding: 6rem 1rem;
+  text-align: center;
+  position: relative;
+  overflow: visible;
+  padding-bottom: 5rem;
+  background-color: #fff;
+  margin-top: 0;
+  z-index: 1;
+}
+
+.aboutHeader {
+  margin-bottom: 4rem;
+}
+
+.aboutSubheading {
+  color: #d97706;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.aboutSubheading::before,
+.aboutSubheading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 2px;
+  height: 60px;
+  background-color: #d97706;
+  transform: translateY(-50%);
+}
+
+.aboutSubheading::before {
+  left: -40px;
+}
+
+.aboutSubheading::after {
+  right: -40px;
+}
+
+.aboutHeading {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.aboutContent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.storyColumn,
+.visionColumn {
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+  text-align: left;
+  padding: 0.5rem;
+}
+
+.imageColumn {
+  flex-shrink: 0;
+  max-width: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0.5rem;
+}
+
+.coffeeSplash {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.columnTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.columnText {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7; /* هذا هو الذي يتحكم في المسافة بين الأسطر */
+  margin-bottom: 1.5rem; /* هذا يتحكم في المسافة بين الفقرات */
+}
+
+.learnMoreButton,
+.readMoreButton {
+  background-color: #333;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.readMoreButton {
+  background-color: #d97706;
+  margin-top: 1.5rem;
+}
+
+.learnMoreButton:hover {
+  background-color: #d97706;
+}
+.readMoreButton:hover {
+  background-color: #bf6704;
+}
+
+.visionFeatures {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 0.8rem;
+}
+
+.checkIcon {
+  color: #d97706;
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+}
+
+/* ========================================================== */
+/* ====== Media Queries ====== */
+/* ========================================================== */
+
+/* الشاشات الكبيرة جدًا */
+@media (min-width: 1201px) {
+  .aboutSection {
+    padding: 10rem 2rem 8rem 2rem;
+    margin-top: 0;
+  }
+  .aboutHeading {
+    font-size: 4rem;
+  }
+}
+
+/* الشاشات المتوسطة */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .aboutSection {
+    padding: 8rem 1.5rem 5rem 1.5rem;
+    margin-top: 0;
+  }
+  .aboutHeading {
+    font-size: 3rem;
+  }
+}
+
+/* التابلت */
+@media (min-width: 481px) and (max-width: 768px) {
+  .aboutSection {
+    padding: 7rem 1rem 4rem 1rem;
+    margin-top: 0;
+  }
+  .aboutContent {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .storyColumn, .visionColumn {
+    max-width: 100%;
+    text-align: center;
+  }
+  .columnTitle {
+    text-align: center;
+  }
+  .learnMoreButton, .readMoreButton {
+    margin: 1rem auto 0;
+    display: block;
+  }
+  .visionFeatures {
+    /* لتوسيط قائمة العناصر في التابلت والموبايل */
+    display: inline-block; /* يجعل الـ ul تأخذ عرض المحتوى فقط */
+    text-align: left; /* يعيد محاذاة العناصر إلى اليسار داخل الـ ul */
+  }
+}
+
+/* الموبايل */
+@media (max-width: 480px) {
+  .aboutSection {
+    padding: 6rem 1rem 3rem 1rem;
+    margin-top: 0;
+  }
+  .aboutHeading {
+    font-size: 2rem;
+  }
+  .aboutContent {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .storyColumn, .visionColumn {
+    text-align: center;
+  }
+  .learnMoreButton, .readMoreButton {
+    display: block;
+    margin: 1rem auto 0;
+  }
+  .visionFeatures {
+    /* لتوسيط قائمة العناصر في التابلت والموبايل */
+    display: inline-block; /* يجعل الـ ul تأخذ عرض المحتوى فقط */
+    text-align: left; /* يعيد محاذاة العناصر إلى اليسار داخل الـ ul */
+  }
+}

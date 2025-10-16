@@ -1,0 +1,121 @@
+/* Testimonial.module.css */
+
+.testimonialSection {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.header {
+  margin-bottom: 50px;
+}
+
+.divider {
+  width: 50px;
+  height: 3px;
+  background-color: #dda77f;
+  margin: 0 auto 15px;
+}
+
+.subHeading {
+  font-size: 16px;
+  color: #dda77f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+.mainHeading {
+  font-size: 40px;
+  color: #333;
+  margin-bottom: 0;
+  font-weight: bold;
+}
+
+.mySwiper {
+  padding-bottom: 50px;
+}
+
+.testimonialCard {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.clientInfo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.clientDetails {
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px;
+}
+
+.clientName {
+  font-size: 18px;
+  color: #333;
+  margin: 0;
+  font-weight: bold;
+}
+
+.clientProfession {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.testimonialText {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Pagination Bullets */
+.bullet {
+  background-color: #d4a574 !important;
+  width: 12px !important;
+  height: 12px !important;
+  margin: 0 5px !important;
+  border-radius: 6px !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
+}
+
+.bulletActive {
+  background-color: #333 !important;
+  width: 40px !important;
+  height: 12px !important;
+}
+
+/* Override Swiper pagination */
+:global(.testimonial-swiper .swiper-pagination) {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  bottom: 0 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .mainHeading {
+    font-size: 32px;
+  }
+}

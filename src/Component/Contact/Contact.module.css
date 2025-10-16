@@ -1,0 +1,250 @@
+.contactSection {
+  padding: 80px 20px;
+  font-family: 'Arial', sans-serif;
+  display: flex; /* Use flexbox for vertical alignment of sections */
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+}
+
+.subHeading {
+  text-align: center;
+  color: #eb9316; /* Coffee color for "CONTACT US" */
+  text-transform: uppercase;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px; /* Less space between sub and main heading */
+  letter-spacing: 1.5px; /* Slightly more spaced letters */
+}
+
+.mainHeading {
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 60px; /* Space below main heading */
+  color: #5a3d1f; /* Darker brown for the main heading */
+  letter-spacing: 1px;
+}
+
+.topContactInfoRow {
+  display: flex;
+  justify-content: center;
+  gap: 80px; /* Increased gap between info items in the top row */
+  margin-bottom: 50px; /* Space between top info row and map/form */
+  width: 100%;
+  max-width: 1000px; /* Limit width */
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column; /* Stack icon, title, detail vertically */
+  align-items: center; /* Center them horizontally */
+  gap: 8px; /* Space between elements within info item */
+  text-align: center; /* Center text */
+  flex: 1; /* Allow items to grow */
+  min-width: 150px; /* Minimum width for each item */
+}
+
+.icon {
+  color: #eb9316; /* Coffee color */
+  font-size: 38px !important; /* Larger icons */
+  margin-bottom: 5px; /* Space below icon */
+}
+
+.infoTitle {
+  font-size: 18px;
+  font-weight: bold; /* Title is bold */
+  color: #5a3d1f; /* Darker brown for titles */
+  margin-bottom: 3px; /* Space between title and detail */
+}
+
+.infoDetail {
+  font-size: 16px;
+  color: #777; /* Softer gray for details */
+  line-height: 1.5;
+}
+
+.mapFormContainer {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+  gap: 30px; /* Gap between map and form */
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px; /* Max width for this container */
+}
+
+.mapContainer {
+  flex: 1; /* Map takes flexible space */
+  min-width: 500px; /* Adjusted min-width for map */
+  height: 480px; /* Slightly larger map height */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Softer shadow */
+}
+
+.contactForm {
+  flex: 1; /* Form takes flexible space */
+  min-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Gap between form groups */
+  background-color: #ffffff; /* White background for the form box */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Softer shadow */
+}
+
+
+
+.inputField,
+.textareaField {
+  width: 100%;
+  padding: 18px 20px; /* More padding for larger fields */
+  border: 1px solid #ddd; /* Lighter gray border */
+  border-radius: 5px; /* Slightly less rounded */
+  font-size: 17px;
+  color: #333;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+.inputField::placeholder,
+.textareaField::placeholder {
+  color: #999; /* Placeholder text color */
+}
+
+.inputField:focus,
+.textareaField:focus {
+  border-color: #eb9316;
+  outline: none;
+  box-shadow: 0 0 5px rgba(235, 147, 22, 0.2);
+}
+
+.textareaField {
+  min-height: 180px; /* Larger text area */
+  resize: vertical;
+}
+
+.submitButton {
+  background-color: #eb9316; /* Coffee color for button */
+  color: #ffffff;
+  padding: 18px 35px; /* More padding for a larger button */
+  border: none;
+  border-radius: 5px; /* Less rounded button */
+  font-size: 19px; /* Larger font size */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start; /* Align button to the left */
+  letter-spacing: 0.5px;
+}
+
+.submitButton:hover {
+  background-color: #d17e12; /* Slightly darker coffee on hover */
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 1200px) {
+  .mapFormContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  .mapContainer,
+  .contactForm {
+    width: 90%;
+    min-width: unset;
+  }
+}
+
+@media (max-width: 992px) {
+  .topContactInfoRow {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  .infoItem {
+    min-width: 250px; /* Allow items to take more width when wrapped */
+    flex: none; /* Do not allow flex grow */
+  }
+  .mapContainer,
+  .contactForm {
+    min-width: unset;
+    width: 95%;
+  }
+  .mainHeading {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainHeading {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  .subHeading {
+    font-size: 14px;
+  }
+  .topContactInfoRow {
+    gap: 30px;
+  }
+  .infoItem {
+    width: 100%; /* Each item takes full width on small screens */
+  }
+  .mapContainer {
+    height: 400px;
+  }
+  .contactForm {
+    padding: 30px;
+    gap: 15px;
+  }
+  .inputField,
+  .textareaField {
+    padding: 15px;
+    font-size: 16px;
+  }
+  .submitButton {
+    padding: 15px 30px;
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactSection {
+    padding: 50px 10px;
+  }
+  .mainHeading {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  .topContactInfoRow {
+    gap: 20px;
+    flex-direction: column; /* Stack info items vertically */
+  }
+  .infoItem {
+    width: 90%;
+  }
+  .icon {
+    font-size: 32px !important;
+  }
+  .infoTitle {
+    font-size: 17px;
+  }
+  .infoDetail {
+    font-size: 15px;
+  }
+  .mapContainer {
+    height: 300px;
+  }
+  .contactForm {
+    padding: 20px;
+  }
+  .inputField,
+  .textareaField {
+    padding: 12px;
+  }
+  .textareaField {
+    min-height: 120px;
+  }
+  .submitButton {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+}

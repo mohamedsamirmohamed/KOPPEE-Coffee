@@ -1,0 +1,54 @@
+.scrollToTop {
+  position: fixed;
+  bottom: 20px; /* المسافة من أسفل الصفحة */
+  right: 20px; /* المسافة من يمين الصفحة */
+  width: 50px; /* عرض الزر */
+  height: 50px; /* طول الزر */
+  background-color: #e2a87a; /* لون الخلفية */
+  color: black; /* لون الأيقونة */
+  border: none;
+  border-radius: 8px; /* حواف ناعمة */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease, opacity 0.4s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* لما الزر يظهر */
+.scrollToTop.show {
+  opacity: 1;
+  visibility: visible;
+  animation: floatButton 2s ease-in-out infinite; /* حركة الزر لفوق وتحت */
+}
+
+/* عند تمرير الماوس */
+.scrollToTop:hover {
+  background-color: #d89b6f;
+  transform: translateY(-3px);
+}
+
+/* أنيميشن حركة البكوس (الزر نفسه) */
+@keyframes floatButton {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px); /* المسافة اللي يطلعها لفوق */
+  }
+}
+
+/* حجم الأيقونة */
+.scrollToTop svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* لو هتستخدم Font Awesome */
+.scrollToTop i {
+  font-size: 1.5rem;
+}

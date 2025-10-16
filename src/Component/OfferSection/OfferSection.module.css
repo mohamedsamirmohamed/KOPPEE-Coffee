@@ -1,0 +1,201 @@
+/* General Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Wave Background Container */
+.waveBackground {
+    display: flex;
+    background-color: #f8f0e5; /* اللون الأساسي للمنطقة ذات التمويج */
+    border-radius: 10px; /* لإعطاء حواف مستديرة للمنطقة بالكامل */
+    overflow: hidden; /* لإخفاء أي جزء زائد عن التمويج */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* ظل خفيف */
+    position: relative;
+    width: 100%;
+    max-width: 1000px; /* لتحديد أقصى عرض للواجهة */
+}
+
+/* التمويج العلوي */
+.waveBackground::before {
+    content: '';
+    position: absolute;
+    top: -20px; /* لضبط مكان بداية التمويج */
+    left: 0;
+    right: 0;
+    height: 40px; /* ارتفاع التمويج */
+    background: url('../Images/overlay-top.png') repeat-x center bottom;
+    background-size: 100px 20px; /* حجم SVG للتمويج */
+    z-index: 1; /* لجعل التمويج فوق الخلفية */
+}
+
+/* التمويج السفلي */
+.waveBackground::after {
+    content: '';
+    position: absolute;
+    bottom: -20px; /* لضبط مكان نهاية التمويج */
+    left: 0;
+    right: 0;
+    height: 40px; /* ارتفاع التمويج */
+    background: url('../Images/overlay-top.png') repeat-x center top;
+    background-size: 100px 20px;
+    z-index: 1;
+}
+
+/* Offer Section Styles */
+.offerSection {
+    flex: 1;
+    background-image: url('https://i.imgur.com/your-coffee-beans-image.jpg'); /* يجب استبدال هذا برابط صورتك لحبوب القهوة */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* طبقة شفافة لتوضيح النص */
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.discount {
+    font-size: 3em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.reservationText {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 0.9em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.featuresList {
+    list-style: none;
+    padding: 0;
+}
+
+.featuresList li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+    font-size: 0.9em;
+}
+
+.featuresList li::before {
+    content: '✓'; /* أيقونة علامة الصح */
+    color: #f0ad4e; /* لون مشابه للزر */
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: bold;
+}
+
+/* Booking Form Section Styles */
+.bookingFormContainer {
+    flex: 1;
+    background-color: #f8f0e5; /* لون الخلفية للجزء الأيمن */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formTitle {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form {
+    width: 100%;
+    max-width: 350px; /* تحديد أقصى عرض للنموذج */
+}
+
+.formGroup {
+    margin-bottom: 20px;
+}
+
+.input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #fff; /* خلفية بيضاء لحقول الإدخال */
+    box-sizing: border-box; /* لضمان أن العرض يشمل البادينج والبوردر */
+}
+
+.input::placeholder {
+    color: #aaa;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #f0ad4e; /* لون مميز عند التركيز */
+    box-shadow: 0 0 5px rgba(240, 173, 78, 0.5);
+}
+
+/* لتعديل ألوان أيقونات المتصفح ل Date و Time */
+.input[type="date"]::-webkit-calendar-picker-indicator,
+.input[type="time"]::-webkit-calendar-picker-indicator {
+    filter: invert(30%) sepia(0%) saturate(700%) hue-rotate(180deg) brightness(80%); /* لجعل الأيقونة أغمق قليلاً */
+}
+
+.bookNowButton {
+    width: 100%;
+    padding: 15px;
+    background-color: #f0ad4e; /* لون زر الحجز */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.bookNowButton:hover {
+    background-color: #eb9316; /* لون أغمق عند التمرير */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .waveBackground {
+        flex-direction: column;
+    }
+    .offerSection {
+        padding: 20px;
+    }
+    .overlay {
+        padding: 20px;
+    }
+    .discount {
+        font-size: 2.5em;
+    }
+    .reservationText {
+        font-size: 1.2em;
+    }
+    .bookingFormContainer {
+        padding: 30px 20px;
+    }
+    .formTitle {
+        font-size: 1.8em;
+        margin-bottom: 20px;
+    }
+}
