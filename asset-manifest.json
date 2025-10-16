@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/KOPPEE-Coffee/static/css/main.9cbdb88d.css",
+    "main.js": "/KOPPEE-Coffee/static/js/main.ebc388af.js",
+    "static/js/453.bad19e0d.chunk.js": "/KOPPEE-Coffee/static/js/453.bad19e0d.chunk.js",
+    "static/media/Generated Image October 16, 2025 - 5_52PM.png": "/KOPPEE-Coffee/static/media/Generated Image October 16, 2025 - 5_52PM.bfa7586a673f20667953.png",
+    "static/media/about.png": "/KOPPEE-Coffee/static/media/about.eaecffd48600a7dd44fd.png",
+    "static/media/ppppp.jpg": "/KOPPEE-Coffee/static/media/ppppp.37824750481021fa3557.jpg",
+    "static/media/fa-solid-900.woff2": "/KOPPEE-Coffee/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/fa-brands-400.woff2": "/KOPPEE-Coffee/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/carousel-1.jpg": "/KOPPEE-Coffee/static/media/carousel-1.23a504b99e4e0bab2628.jpg",
+    "static/media/service-2.jpg": "/KOPPEE-Coffee/static/media/service-2.e3e2bbc160466327cd49.jpg",
+    "static/media/carousel-2.jpg": "/KOPPEE-Coffee/static/media/carousel-2.1a8d62d6bce3a4ef7885.jpg",
+    "static/media/service-1.jpg": "/KOPPEE-Coffee/static/media/service-1.d7febddd4fe0b8ddd2fd.jpg",
+    "static/media/service-4.jpg": "/KOPPEE-Coffee/static/media/service-4.a9cfc5cda96c1cbf1035.jpg",
+    "static/media/service-3.jpg": "/KOPPEE-Coffee/static/media/service-3.fe7b60be60599bcdf0cc.jpg",
+    "static/media/fa-regular-400.woff2": "/KOPPEE-Coffee/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/menu-3.jpg": "/KOPPEE-Coffee/static/media/menu-3.c6d42442e63f4d67efec.jpg",
+    "static/media/menu-1.jpg": "/KOPPEE-Coffee/static/media/menu-1.29709195e3c9ba4e8847.jpg",
+    "static/media/menu-2.jpg": "/KOPPEE-Coffee/static/media/menu-2.de38edaf22bbc8206545.jpg",
+    "static/media/fa-v4compatibility.woff2": "/KOPPEE-Coffee/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/KOPPEE-Coffee/index.html",
+    "main.9cbdb88d.css.map": "/KOPPEE-Coffee/static/css/main.9cbdb88d.css.map",
+    "main.ebc388af.js.map": "/KOPPEE-Coffee/static/js/main.ebc388af.js.map",
+    "453.bad19e0d.chunk.js.map": "/KOPPEE-Coffee/static/js/453.bad19e0d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9cbdb88d.css",
+    "static/js/main.ebc388af.js"
+  ]
+}
